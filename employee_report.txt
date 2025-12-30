@@ -1,0 +1,13 @@
+=== Employee Summary Report ===
+
+Total Employees: 5
+Total Salary: 7540000.0
+Highest Salary: 6000000.0
+Lowest Salary: 60000.0
+
+--- Employee Details ---
+ID: EMP1, Name: Samar, Role: Web Developer, Salary: 500000.00
+ID: EMP2, Name: Marah, Role: Web Developer, Salary: 900000.00
+ID: EMP3, Name: Hosni, Role: Cloud Architect, Salary: 6000000.00
+ID: EMP4, Name: teya, Role: Technical Writer, Salary: 60000.00
+ID: EMP6, Name: ola, Role: Network Engineer, Salary: 80000.00
